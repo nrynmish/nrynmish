@@ -1,0 +1,2 @@
+# The generators use only the standard library (Python 3.11+). Tests need pytest.
+pytest==9.2.0

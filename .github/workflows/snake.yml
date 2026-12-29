@@ -1,0 +1,51 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "37 0 * * *" # 00:37 UTC, daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/snake.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: false
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#e8eaed&color_dots=#161b21,#29323a,#3c4d57,#5d8a95,#a9e8f2
+            dist/snake-light.svg?color_snake=#1f2328&color_dots=#ebedf0,#c5d9de,#8fb9c2,#4f8f9c,#1f5f6c
+
+      - name: Validate SVGs
+        run: python3 scripts/svg.py dist/snake-dark.svg dist/snake-light.svg
+
+      - name: Publish to the output branch if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          export GIT_INDEX_FILE="$RUNNER_TEMP/snake-index"
+          git --work-tree=dist add --all .
+          tree=$(git write-tree)
+          parent=()
+          if git fetch --quiet --depth=1 origin output; then
+            if [ "$tree" = "$(git rev-parse 'FETCH_HEAD^{tree}')" ]; then
+              echo "Nothing changed."
+              exit 0
+            fi
+            parent=(-p "$(git rev-parse FETCH_HEAD)")
+          fi
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "chore: update contribution snake")
+          git push --quiet origin "$commit:refs/heads/output"

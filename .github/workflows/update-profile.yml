@@ -1,0 +1,59 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # 00:17 UTC, daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "tests/**", "profile.toml", "requirements.txt", ".github/workflows/update-profile.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: UTC
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Test
+        run: |
+          pip install --quiet -r requirements.txt
+          python -m pytest -q
+
+      - name: Fetch data and generate assets
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/generate_profile.py
+
+      - name: Validate SVGs
+        run: python scripts/svg.py assets/*.svg
+
+      - name: Commit if anything changed
+        run: |
+          git add README.md assets
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          # Authored by the bot, so these commits never count as contributions.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -m "chore: update profile assets"
+          git pull --quiet --rebase origin main
+          git push --quiet origin HEAD:main

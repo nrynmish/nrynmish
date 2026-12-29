@@ -1,0 +1,119 @@
+# Hand-written facts. Everything else on the profile is fetched from GitHub.
+
+[identity]
+login = "nrynmish"
+name = "Narayan Mishra"
+intro = "I work on robots, the simulators that test them, and the software around both."
+areas = ["robotics", "simulation", "distributed systems", "AI/ML", "full-stack"]
+typing = [
+  "Open-source contributor",
+  "Robotics engineer",
+  "Software developer",
+  "Building systems that move from simulation to reality",
+]
+
+[terminal]
+university = "Delhi Technological University"
+discipline = "Environmental Engineering"
+team = "UGV-DTU"
+focus = [
+  "Robotics & autonomous systems",
+  "Open-source engineering",
+  "AI/ML & RAG",
+  "Full-stack development",
+  "Distributed systems",
+]
+
+[city]
+# Repositories that never get a named tower.
+exclude = ["nrynmish/nrynmish"]
+towers = 8
+
+[stack]
+Robotics = ["ROS", "ROS 2", "Gazebo", "RViz", "Mavlink", "Arduino"]
+Languages = ["Python", "C++", "Java", "JavaScript", "TypeScript", "Dart"]
+"AI/ML" = ["RAG", "LLMs", "OpenCV", "Machine Learning"]
+Backend = ["FastAPI", "Node.js", "PostgreSQL", "Redis"]
+Frontend = ["Next.js", "React", "Flutter", "Tailwind CSS"]
+Infrastructure = ["Linux", "Docker", "Git", "GitHub Actions"]
+
+# Pull requests to these owners appear in ~/open-source with their live status.
+[open_source.owners]
+gazebosim = "Gazebo"
+kubeflow = "Kubeflow"
+dask = "Dask"
+OSGeo = "GRASS GIS"
+AOSSIE-Org = "AOSSIE"
+
+# One entry per PR. `featured` rows are always visible, in this order; the rest
+# sit in the expandable list. A PR without an entry is still listed, with no note.
+# `reverted_by` marks a merge that upstream later backed out.
+[[open_source.pr]]
+ref = "gazebosim/gz-transport#1066"
+featured = true
+note = "Capturing lambdas could not be passed as service callbacks; adds constrained overloads that accept them without breaking existing callers."
+
+[[open_source.pr]]
+ref = "gazebosim/gz-cmake#599"
+featured = true
+reverted_by = "https://github.com/gazebosim/gz-cmake/pull/622"
+note = "Generated CMake package configs relied on deprecated CMP0219 escaping. Backed out after downstream build failures; #624 is the follow-up."
+
+[[open_source.pr]]
+ref = "gazebosim/gz-cmake#624"
+featured = true
+note = "Second attempt at the CMP0219 fix, this time keeping dependencies registered through `REQUIRED_BY`."
+
+[[open_source.pr]]
+ref = "gazebosim/ros_gz#1057"
+featured = true
+note = "Spawn, delete and set-pose tools only worked in a world named `default`; adds `--world` and automatic discovery."
+
+[[open_source.pr]]
+ref = "gazebosim/gz-sim#4510"
+featured = true
+note = "Magnetometer readings ignored the world heading in ENU mode."
+
+[[open_source.pr]]
+ref = "kubeflow/testing#1106"
+featured = true
+note = "Reusable action that checks OWNERS approvers against Kubeflow's team membership."
+
+[[open_source.pr]]
+ref = "dask/distributed#9455"
+featured = true
+note = "Pointing a browser at a Dask TCP port now gets a clear HTTP 400 instead of a confusing handshake failure."
+
+[[open_source.pr]]
+ref = "OSGeo/grass#8464"
+featured = true
+note = "`GridModule` cleanup matched mapsets by name prefix and could delete unrelated ones; tracks ownership instead."
+
+[[open_source.pr]]
+ref = "AOSSIE-Org/Agora-Blockchain#269"
+featured = true
+note = "An interrupted upload could crash the anonymous verifier process (denial of service)."
+
+[[open_source.pr]]
+ref = "gazebosim/gz-sim#4524"
+note = "Worlds with certain sensor types on joints could not be reloaded after saving."
+
+[[open_source.pr]]
+ref = "gazebosim/gz-sim#4523"
+note = "Models such as `55gal_Drum` vanished on save because the name was parsed as a version number."
+
+[[open_source.pr]]
+ref = "gazebosim/gz-sim#4521"
+note = "One-command Pixi environment for the CartPole reinforcement-learning example."
+
+[[open_source.pr]]
+ref = "gazebosim/gz-cmake#627"
+note = "Moves the bundled linter from cpplint 1.5.4 to 2.0.2, keeping Gazebo's filters."
+
+[[open_source.pr]]
+ref = "gazebosim/gz-transport#1071"
+note = "Lets `gz topic --echo` print a single, possibly nested, message field."
+
+[[open_source.pr]]
+ref = "kubeflow/testing#1107"
+note = "Shared stale-bot workflow so repositories stop maintaining their own copies."
