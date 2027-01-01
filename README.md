@@ -84,14 +84,14 @@
 ### `~/activity`
 
 <!-- activity:start -->
-**Latest:** committed [test(agent): measure worker patience until it gives up](https://github.com/nrynmish/krab/commit/46aef45fc5bf05344aeb73df9eb208c45fa345e5) to nrynmish/krab, 2026-12-30 UTC.
+**Latest:** had [Complete Parocare remediation: security, agency workflows, scheduling and coverage](https://github.com/dakshhpanchal/parocare/pull/1) merged into dakshhpanchal/parocare, 2026-12-31 UTC.
 
 | Recent commits | Recently updated repos | Recently merged PRs |
 |:--|:--|:--|
-| `12-30` [test(agent): measure worker patience until…](https://github.com/nrynmish/krab/commit/46aef45fc5bf05344aeb73df9eb208c45fa345e5)<br>krab | `12-30` [krab](https://github.com/nrynmish/krab)<br>TypeScript | `12-24` [Fix callable service callback overloads](https://github.com/gazebosim/gz-transport/pull/1066)<br>gazebosim/gz-transport |
-| `12-30` [feat: complete R2 protection and distribute…](https://github.com/nrynmish/krab/commit/766f676a850c40c06331381db67fd6318cc637f9)<br>krab | `12-24` [leela](https://github.com/nrynmish/leela)<br>TypeScript | `12-13` [Fix CMP0219 escaping in gz\_add\_component](https://github.com/gazebosim/gz-cmake/pull/599)<br>gazebosim/gz-cmake (later reverted) |
-| `12-29` [chore: add Google Search Console verificati…](https://github.com/nrynmish/krab/commit/203b6fe7987ee220c84f32fa9291e7b5305984a5)<br>krab | `11-20` [nvidia-kernel-fix](https://github.com/nrynmish/nvidia-kernel-fix)<br>Shell | `12-11` [fix: sync generated API types](https://github.com/vedantsinggh/parocare/pull/4)<br>vedantsinggh/parocare |
-| `12-29` [test(agent): cover desktop worker interface…](https://github.com/nrynmish/krab/commit/b5579191987e4946be883709387835eef6a1f3fc)<br>krab | `10-17` [achilles](https://github.com/nrynmish/achilles)<br>C++ | `12-10` [feat: complete phase 1 subphases 14 and 15](https://github.com/vedantsinggh/parocare/pull/3)<br>vedantsinggh/parocare |
+| `12-30` [test(agent): measure worker patience until…](https://github.com/nrynmish/krab/commit/46aef45fc5bf05344aeb73df9eb208c45fa345e5)<br>krab | `12-30` [krab](https://github.com/nrynmish/krab)<br>TypeScript | `12-31` [Complete Parocare remediation: security, ag…](https://github.com/dakshhpanchal/parocare/pull/1)<br>dakshhpanchal/parocare |
+| `12-30` [feat: complete R2 protection and distribute…](https://github.com/nrynmish/krab/commit/766f676a850c40c06331381db67fd6318cc637f9)<br>krab | `12-24` [leela](https://github.com/nrynmish/leela)<br>TypeScript | `12-24` [Fix callable service callback overloads](https://github.com/gazebosim/gz-transport/pull/1066)<br>gazebosim/gz-transport |
+| `12-29` [chore: add Google Search Console verificati…](https://github.com/nrynmish/krab/commit/203b6fe7987ee220c84f32fa9291e7b5305984a5)<br>krab | `11-20` [nvidia-kernel-fix](https://github.com/nrynmish/nvidia-kernel-fix)<br>Shell | `12-13` [Fix CMP0219 escaping in gz\_add\_component](https://github.com/gazebosim/gz-cmake/pull/599)<br>gazebosim/gz-cmake (later reverted) |
+| `12-29` [test(agent): cover desktop worker interface…](https://github.com/nrynmish/krab/commit/b5579191987e4946be883709387835eef6a1f3fc)<br>krab | `10-17` [achilles](https://github.com/nrynmish/achilles)<br>C++ | `12-11` [fix: sync generated API types](https://github.com/vedantsinggh/parocare/pull/4)<br>vedantsinggh/parocare |
 <!-- activity:end -->
 
 ---
