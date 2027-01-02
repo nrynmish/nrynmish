@@ -32,7 +32,7 @@
 ### `~/open-source`
 
 <!-- open-source:start -->
-**2** merged (1 later reverted) · **13** open. Open means under review, not accepted.
+**3** merged (1 later reverted) · **12** open. Open means under review, not accepted.
 
 | Project | Pull request | Status | Problem it solves |
 |:--|:--|:--|:--|
@@ -56,7 +56,7 @@
 | **Gazebo**<br>`gz‑sim` | [Fix saving Fuel models whose names start with a digit](https://github.com/gazebosim/gz-sim/pull/4523) `#4523` | ○ open | Models such as `55gal_Drum` vanished on save because the name was parsed as a version number. |
 | **Gazebo**<br>`gz‑sim` | [Add Pixi setup for CartPole RL example](https://github.com/gazebosim/gz-sim/pull/4521) `#4521` | ○ open | One-command Pixi environment for the CartPole reinforcement-learning example. |
 | **Gazebo**<br>`gz‑cmake` | [Update bundled cpplint to 2.0.2](https://github.com/gazebosim/gz-cmake/pull/627) `#627` | ○ open | Moves the bundled linter from cpplint 1.5.4 to 2.0.2, keeping Gazebo's filters. |
-| **Gazebo**<br>`gz‑transport` | [Add field selection to gz topic echo](https://github.com/gazebosim/gz-transport/pull/1071) `#1071` | ○ open | Lets `gz topic --echo` print a single, possibly nested, message field. |
+| **Gazebo**<br>`gz‑transport` | [Add field selection to gz topic echo](https://github.com/gazebosim/gz-transport/pull/1071) `#1071` | ● merged | Lets `gz topic --echo` print a single, possibly nested, message field. |
 
 </details>
 <!-- open-source:end -->
@@ -84,14 +84,14 @@
 ### `~/activity`
 
 <!-- activity:start -->
-**Latest:** had [Complete Parocare remediation: security, agency workflows, scheduling and coverage](https://github.com/dakshhpanchal/parocare/pull/1) merged into dakshhpanchal/parocare, 2026-12-31 UTC.
+**Latest:** had [Add field selection to gz topic echo](https://github.com/gazebosim/gz-transport/pull/1071) merged into gazebosim/gz-transport, 2027-01-01 UTC.
 
 | Recent commits | Recently updated repos | Recently merged PRs |
 |:--|:--|:--|
-| `12-30` [test(agent): measure worker patience until…](https://github.com/nrynmish/krab/commit/46aef45fc5bf05344aeb73df9eb208c45fa345e5)<br>krab | `12-30` [krab](https://github.com/nrynmish/krab)<br>TypeScript | `12-31` [Complete Parocare remediation: security, ag…](https://github.com/dakshhpanchal/parocare/pull/1)<br>dakshhpanchal/parocare |
-| `12-30` [feat: complete R2 protection and distribute…](https://github.com/nrynmish/krab/commit/766f676a850c40c06331381db67fd6318cc637f9)<br>krab | `12-24` [leela](https://github.com/nrynmish/leela)<br>TypeScript | `12-24` [Fix callable service callback overloads](https://github.com/gazebosim/gz-transport/pull/1066)<br>gazebosim/gz-transport |
-| `12-29` [chore: add Google Search Console verificati…](https://github.com/nrynmish/krab/commit/203b6fe7987ee220c84f32fa9291e7b5305984a5)<br>krab | `11-20` [nvidia-kernel-fix](https://github.com/nrynmish/nvidia-kernel-fix)<br>Shell | `12-13` [Fix CMP0219 escaping in gz\_add\_component](https://github.com/gazebosim/gz-cmake/pull/599)<br>gazebosim/gz-cmake (later reverted) |
-| `12-29` [test(agent): cover desktop worker interface…](https://github.com/nrynmish/krab/commit/b5579191987e4946be883709387835eef6a1f3fc)<br>krab | `10-17` [achilles](https://github.com/nrynmish/achilles)<br>C++ | `12-11` [fix: sync generated API types](https://github.com/vedantsinggh/parocare/pull/4)<br>vedantsinggh/parocare |
+| `01-01` [Add field selection to gz topic echo (\#1071)](https://github.com/gazebosim/gz-transport/commit/84715ff7d2b711ee100769eaf6d40a7dcc3d147f)<br>gz-transport | `12-30` [krab](https://github.com/nrynmish/krab)<br>TypeScript | `01-01` [Add field selection to gz topic echo](https://github.com/gazebosim/gz-transport/pull/1071)<br>gazebosim/gz-transport |
+| `12-30` [test(agent): measure worker patience until…](https://github.com/nrynmish/krab/commit/46aef45fc5bf05344aeb73df9eb208c45fa345e5)<br>krab | `12-24` [leela](https://github.com/nrynmish/leela)<br>TypeScript | `12-31` [Complete Parocare remediation: security, ag…](https://github.com/dakshhpanchal/parocare/pull/1)<br>dakshhpanchal/parocare |
+| `12-30` [feat: complete R2 protection and distribute…](https://github.com/nrynmish/krab/commit/766f676a850c40c06331381db67fd6318cc637f9)<br>krab | `11-20` [nvidia-kernel-fix](https://github.com/nrynmish/nvidia-kernel-fix)<br>Shell | `12-24` [Fix callable service callback overloads](https://github.com/gazebosim/gz-transport/pull/1066)<br>gazebosim/gz-transport |
+| `12-29` [chore: add Google Search Console verificati…](https://github.com/nrynmish/krab/commit/203b6fe7987ee220c84f32fa9291e7b5305984a5)<br>krab | `10-17` [achilles](https://github.com/nrynmish/achilles)<br>C++ | `12-13` [Fix CMP0219 escaping in gz\_add\_component](https://github.com/gazebosim/gz-cmake/pull/599)<br>gazebosim/gz-cmake (later reverted) |
 <!-- activity:end -->
 
 ---
